@@ -2,7 +2,6 @@
 
 [![CI](https://github.com/synt2x/port/actions/workflows/ci.yml/badge.svg)](https://github.com/synt2x/port/actions/workflows/ci.yml)
 
-**English** · [Русский](README.ru.md)
 
 🔌 A tiny zero-dependency CLI that checks whether a TCP port is free. It performs a real TCP connection, so "free" means nothing is accepting connections on that address.
 
